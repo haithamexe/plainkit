@@ -1,0 +1,72 @@
+{
+  "name": "plainkit",
+  "version": "0.1.0",
+  "description": "Small, dependency-free Node building blocks for developer tools: a DevTools client over a pipe, finding and driving an installed Chromium browser, atomic file writes, a per-tool home folder, stopping a process tree, a small YAML reader for API specs, and a runner that gives a test suite its own temp folder. Windows, macOS and Linux.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./browser": {
+      "types": "./dist/browser.d.ts",
+      "default": "./dist/browser.js"
+    },
+    "./cdp": {
+      "types": "./dist/cdp.d.ts",
+      "default": "./dist/cdp.js"
+    },
+    "./fs": {
+      "types": "./dist/fs.d.ts",
+      "default": "./dist/fs.js"
+    },
+    "./process": {
+      "types": "./dist/process.d.ts",
+      "default": "./dist/process.js"
+    },
+    "./yaml": {
+      "types": "./dist/yaml.d.ts",
+      "default": "./dist/yaml.js"
+    },
+    "./tempdir": {
+      "types": "./dist/tempdir.d.ts",
+      "default": "./dist/tempdir.js"
+    }
+  },
+  "bin": {
+    "plainkit-temp-run": "./dist/bin/temp-run.js"
+  },
+  "files": [
+    "dist",
+    "!dist/__tests__",
+    "!dist/**/*.tsbuildinfo",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "clean": "tsc -b --clean",
+    "test": "tsc -b && node dist/bin/temp-run.js --name plainkit-test node --test \"dist/__tests__/*.test.js\"",
+    "prepare": "tsc -b"
+  },
+  "keywords": [
+    "devtools-protocol",
+    "cdp",
+    "chromium",
+    "headless",
+    "atomic-write",
+    "kill-tree",
+    "zero-dependency",
+    "yaml",
+    "temp-folder"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "~5.9.3"
+  }
+}
