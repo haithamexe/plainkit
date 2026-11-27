@@ -3,6 +3,14 @@
   "version": "0.1.0",
   "description": "Small, dependency-free Node building blocks for developer tools: a DevTools client over a pipe, finding and driving an installed Chromium browser, atomic file writes, a per-tool home folder, stopping a process tree, a small YAML reader for API specs, and a runner that gives a test suite its own temp folder. Windows, macOS and Linux.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/haithamexe/plainkit.git"
+  },
+  "homepage": "https://github.com/haithamexe/plainkit#readme",
+  "bugs": {
+    "url": "https://github.com/haithamexe/plainkit/issues"
+  },
   "type": "module",
   "engines": {
     "node": ">=22"
